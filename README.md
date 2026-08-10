@@ -2,7 +2,7 @@
 
 Minimal, versioned runtime assets required by the [SpeechGen Unreal Engine plugin](https://github.com/MC-Oruc/SpeechGen). Binary assets are published only through GitHub Releases and never committed to Git or Git LFS.
 
-The current release contains one supported Kokoro-82M v1.0 CPU mixed-precision model and its English voice data. SpeechGen downloads this exact runtime automatically in the Unreal Editor and stages it into packaged games. No alternative model catalog is provided.
+The current release contains one supported Kokoro-82M v1.0 CPU mixed-precision model, its English voice data, Kokoro configuration, and the CMU pronunciation dictionary required by SpeechGen. SpeechGen downloads this exact runtime automatically in the Unreal Editor and stages it into packaged games. No alternative model catalog is provided.
 
 ## Attribution
 
